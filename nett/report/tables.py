@@ -25,7 +25,7 @@ HEAD = {"rsm_corr_mean": r"RSM corr.$\uparrow$", "ra_mae": r"RA MAE$\downarrow$"
 DEC = {"rsm_corr_mean": 3, "ra_mae": 3, "orientation_error_mean": 1, "psnr": 1, "ssim": 3, "nrmse": 2}
 HIGHER = {"rsm_corr_mean", "psnr", "ssim"}
 REAL_NAME = {"steel-wire": r"\shortstack[l]{steel wire\\(WAXS)}", "aragonite": r"\shortstack[l]{aragonite\\(WAXS)}",
-             "beaver-tooth": r"\shortstack[l]{beaver tooth\\(WAXS)}", "narwhal-tusk": r"\shortstack[l]{narwhal tusk\\(SAXS)}"}
+             "beaver-tooth": r"\shortstack[l]{beaver tooth\\(WAXS)}"}
 LABEL = {"NeTT": r"\textbf{NeTT (ours)}", "SH": "SH", "GK": "GK", "ZH": "ZH"}
 
 

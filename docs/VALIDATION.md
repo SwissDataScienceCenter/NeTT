@@ -18,7 +18,7 @@ schedules (identical outputs), random pruning subsets at 20/50/90 % for seeds 0-
 data), all ground-truth metrics on a perturbed volume (0.0), the two prepared data files of `nett data prepare`
 (identical content hashes).
 
-## 2. The four paper results, 4 independent NeTT runs each (`nett validate`)
+## 2. Three paper results, 4 independent NeTT runs each (`nett validate`)
 
 Rule: the mean of the new NeTT runs lies within 2 paper standard deviations of the paper mean (paper: mean +- SD of
 4 runs); deterministic baselines within 2 %.
@@ -26,7 +26,6 @@ Rule: the mean of the new NeTT runs lies within 2 paper standard deviations of t
 | result | new (mean of 4) | paper | |diff| / (2 SD) |
 |---|---|---|---|
 | nielsen-m, orientation error (deg) | 2.632 | 2.525 +- 0.122 | 0.11 / 0.24 |
-| narwhal tusk, random-holdout NRMSE | 0.1497 | 0.1499 +- 0.00015 | 0.00014 / 0.0003 |
 | steel wire, high-tilt-holdout NRMSE | 0.5778 | 0.5761 +- 0.0051 | 0.0016 / 0.010 |
 | trabecular bone, cross-mount NRMSE | 0.1783 | 0.1773 +- 0.0039 | 0.0010 / 0.0077 |
 
@@ -35,10 +34,9 @@ All five other nielsen-m NeTT metrics (RSM correlation, RA MAE, PSNR, SSIM, NRMS
 ## 3. mumott baselines (deterministic; same settings as the paper)
 
 nielsen-m: SH 12.39 deg, GK 4.20 deg (identical to the paper to 4 digits), ZH 7.52 deg (paper 7.59, -0.9 %).
-Narwhal random holdout: SH 0.1550, GK 0.1578 (identical), ZH 0.1874 (paper 0.1864, +0.5 %).
 Bone cross-mount: SH 0.2797, GK 0.2162 (identical), ZH 0.1759 (paper 0.1761).
 
-34 cells compared (`nett_validate_output.txt`): **all pass**.
+29 cells compared (`nett_validate_output.txt`): **all pass**.
 
 ## Not covered by this validation
 

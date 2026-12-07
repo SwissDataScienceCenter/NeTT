@@ -14,9 +14,9 @@ figure generators.
 from nett import NeTTConfig, fit
 from nett.data import registry, splits
 
-ds = registry.get("narwhal-tusk")                       # any mumott DataContainer works, see below
+ds = registry.get("steel-wire")                         # any mumott DataContainer works, see below
 train, held = splits.split(ds.dc(), "random", 0.15, 42)
-result = fit(train, NeTTConfig(ell_max=8), held_dc=held)     # ell_max is the only parameter you choose
+result = fit(train, NeTTConfig(ell_max=12), held_dc=held)     # ell_max is the only parameter you choose
 coeffs = result.coefficients                            # (X, Y, Z, C) float32 SH coefficients, mumott ordering
 ```
 
@@ -42,7 +42,7 @@ The paper's numbers were produced with torch 2.8, mumott 2.3 and astra-toolbox 2
 export NETT_DATA=$PWD/data NETT_RESULTS=$PWD/results
 nett data download && nett data prepare       # Zenodo -> $NETT_DATA (see docs/DATA.md)
 
-nett plan                                      # the 464 runs behind all tables/figures (experiment, dataset, method, seed ...)
+nett plan                                      # the 450 runs behind all tables/figures (experiment, dataset, method, seed ...)
 nett run table1/nielsen-t/NeTT_s0              # one run (~1 GPU-hour for NeTT, <1 h for baselines)
 nett worker --experiment table1 table2 bone    # work through experiments; start several workers in parallel
 sbatch scripts/slurm/node_workers.sbatch       # SLURM: one node, 4 GPUs x N workers pulling from the same queue
@@ -55,7 +55,7 @@ nett validate                                  # compare with the numbers printe
 | experiment | content | runs |
 |---|---|---|
 | `table1` | 3 simulated phantoms × {NeTT ×4 seeds, SH, GK, ZH}, ground-truth metrics (Table 1, SI isotropic/RSM-corr tables) | 21 |
-| `table2` | 4 experimental datasets × {random, high-tilt holdout} × {NeTT ×4, SH, GK, ZH}, held-out NRMSE (Table 2) | 56 |
+| `table2` | 3 experimental datasets × {random, high-tilt holdout} × {NeTT ×4, SH, GK, ZH}, held-out NRMSE (Table 2) | 42 |
 | `bone` | trabecular bone, two mounts: cross-mount NRMSE and orientation agreement | 18 |
 | `noise` | Poisson rates 10 and 31.6 (100 = `table1`) × {NeTT, SH, GK} | 18 |
 | `sparsity` | {Max-Min, 3 random} pruning × levels 100…20 % (+10 %) × {NeTT, SH, GK} | 342 |

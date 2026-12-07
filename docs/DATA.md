@@ -11,7 +11,6 @@ All datasets are public (Zenodo). `nett data download` fetches only the files th
 | `steel-wire` | 10889439 | `gamma_220.h5` | WAXS (Carlsen et al. 2024), **hot pixel masked** |
 | `aragonite` | 14800063 | `aragonite_221.h5` | WAXS, **rebinned 96 → 48 azimuthal bins** |
 | `beaver-tooth` | 15826720 | `apatite_002.h5` | WAXS |
-| `narwhal-tusk` | 15089410 | `SASTT_ID108_150um_mineral_projections.h5` (inside the 631 MB `SAXS_tensor_tomography-projections.zip`) | SAXS (check the licence stated on the record) |
 
 ## The two modifications of raw data (`nett/data/prepare.py`)
 
@@ -21,7 +20,7 @@ All datasets are public (Zenodo). `nett data download` fetches only the files th
   below 5e3) with valid weight 1. Its weight is set to 0. Nothing else is changed.
 
 `nett data download` + `nett data prepare` were run from scratch on 2026-11-24 (about 2.9 GB, 2.5 min): every file matched the
-Zenodo checksum, the extracted bone and narwhal files are byte-identical (MD5) to the copies used for the paper, and the Nielsen,
+Zenodo checksum, the extracted bone files are byte-identical (MD5) to the copies used for the paper, and the Nielsen,
 steel-wire, aragonite and beaver-tooth downloads are MD5-identical to the paper's raw files. `nett data prepare` was verified to reproduce, bit-for-bit in content (SHA-256 over all datasets), the two prepared
 files that were used to produce the paper's numbers.
 
@@ -40,5 +39,5 @@ projections of the highest tilt level).
 
 ```
 $NETT_DATA/raw/<name>/...          downloads
-$NETT_DATA/nielsen/ bone/ steel_wire/ aragonite_b48/ beaver_tooth/ narwhal_tusk/     prepared (links or derived files)
+$NETT_DATA/nielsen/ bone/ steel_wire/ aragonite_b48/ beaver_tooth/     prepared (links or derived files)
 ```

@@ -1,7 +1,8 @@
-data/
-results/
+# top-level output folders only: an unanchored "data/" would also hide the package nett/data/
+/data/
+/results/
 __pycache__/
 *.egg-info/
 .pytest_cache/
-paper_tables/
-paper_figures/
+/paper_tables/
+/paper_figures/

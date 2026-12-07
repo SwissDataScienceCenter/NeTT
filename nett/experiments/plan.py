@@ -7,7 +7,7 @@ reconstruction (NeTT or a mumott baseline) of one dataset under one data conditi
 experiment      what it produces                                                                             evaluation
 ==============  ===========================================================================================  ==========
 ``table1``      simulated phantoms x {NeTT x 4 seeds, SH, GK, ZH}; Table 1 (+ SI isotropic/RSM-corr tables)  ground truth
-``table2``      4 experimental datasets x {random, high-tilt holdout} x {NeTT x 4 seeds, SH, GK, ZH}          held-out NRMSE
+``table2``      3 experimental datasets x {random, high-tilt holdout} x {NeTT x 4 seeds, SH, GK, ZH}          held-out NRMSE
 ``bone``        trabecular bone, mounts main/remount: cross-mount NRMSE + orientation agreement (+combined)   cross-mount
 ``noise``       phantoms at Poisson rates 10, 31.6 (100 = table1) x {NeTT, SH, GK}; the noise figure         ground truth
 ``sparsity``    phantoms x {maxmin, random, random1, random2} pruning x levels x {NeTT, SH, GK}; figures      ground truth
@@ -22,7 +22,7 @@ from dataclasses import dataclass, field
 from typing import Dict, Iterator, List, Optional, Tuple
 
 PHANTOMS = ("nielsen-m", "nielsen-t", "nielsen-mammoth")
-REAL = ("steel-wire", "aragonite", "beaver-tooth", "narwhal-tusk")
+REAL = ("steel-wire", "aragonite", "beaver-tooth")
 BASELINES = ("SH", "GK", "ZH")
 SEEDS = (0, 1, 2, 3)
 NOISE_RATES = ("1.0e+01", "3.2e+01")           # 1.0e+02 is the clean data of table1

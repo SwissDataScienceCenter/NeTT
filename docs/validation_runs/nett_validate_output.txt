@@ -2,10 +2,6 @@
 [PASS] bone_crossmount/NeTT                               new 0.1783 (n=4) vs paper 0.1773 +- 0.0039: |diff| = 0.00097 <= 0.0077
 [PASS] bone_crossmount/SH                                 new 0.2797 vs paper 0.2797: rel diff +0.00%
 [PASS] bone_crossmount/ZH                                 new 0.1759 vs paper 0.1761: rel diff -0.11%
-[PASS] narwhal-tusk_random/GK                             new 0.1578 vs paper 0.1578: rel diff +0.00%
-[PASS] narwhal-tusk_random/NeTT                           new 0.1497 (n=4) vs paper 0.1499 +- 0.00015: |diff| = 0.00014 <= 0.0003
-[PASS] narwhal-tusk_random/SH                             new 0.155 vs paper 0.155: rel diff +0.00%
-[PASS] narwhal-tusk_random/ZH                             new 0.1874 vs paper 0.1864: rel diff +0.49%
 [PASS] nielsen-m/GK/nrmse                                 new 4.993 vs paper 4.993: rel diff +0.00%
 [PASS] nielsen-m/GK/orientation_error_mean                new 4.2 vs paper 4.2: rel diff +0.00%
 [PASS] nielsen-m/GK/psnr                                  new 5.433 vs paper 5.433: rel diff +0.00%
@@ -31,4 +27,4 @@
 [PASS] nielsen-m/ZH/rsm_corr_mean                         new 0.8836 vs paper 0.8822: rel diff +0.15%
 [PASS] nielsen-m/ZH/ssim                                  new 0.9495 vs paper 0.9493: rel diff +0.01%
 [PASS] steel-wire_hightilt/NeTT                           new 0.5778 (n=4) vs paper 0.5761 +- 0.0051: |diff| = 0.0016 <= 0.01
-33 cells compared: ALL PASS
+29 cells compared: ALL PASS

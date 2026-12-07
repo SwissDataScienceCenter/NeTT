@@ -241,7 +241,7 @@ def fig_robustness(C: Ctx, out: Path, metric=ORI, fname: str = "fig_robustness.p
 
 K_DIRECTIONS = 30
 ALPHA_DEG = {"nielsen-m": 45.0, "nielsen-t": 45.0, "nielsen-mammoth": 45.0, "bone-main": 45.0, "steel-wire": 45.0,
-             "aragonite": 44.0, "beaver-tooth": 40.0, "narwhal-tusk": 41.0}     # tilt limit (deg); selects the default RSM-location
+             "aragonite": 44.0, "beaver-tooth": 40.0}     # tilt limit (deg); selects the default RSM-location
 
 _PLANES = {   # key: (slice, projection (sum over the out-of-plane axis), title, [voxel -> (fixed, column, row)])
     "yz": (lambda v, x, y, z: v[x, :, :].T, lambda v, x, y, z: v.sum(0).T, "YZ  (x={x})", "YZ  (proj. over X)", lambda a, b, c: (a, b, c)),
@@ -363,7 +363,6 @@ WEDGE = OrderedDict([
     ("fig_steelwire_wedge", dict(dataset="steel-wire", kind="real", k=0, plane="xy", projection=True, voxel=(36, 31, 23), z=23)),
     ("fig_aragonite_wedge", dict(dataset="aragonite", kind="real")),
     ("fig_beaver_wedge", dict(dataset="beaver-tooth", kind="real", k=0, voxel=(18, 24, 19), x=18)),
-    ("fig_narwhal_wedge", dict(dataset="narwhal-tusk", kind="real")),
 ])
 _METHOD_TITLE = {"NeTT": "NeTT (ours)", "SH": "mumott SH", "GK": "mumott GK", "ZH": "mumott ZH"}
 

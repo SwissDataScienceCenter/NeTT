@@ -1,6 +1,6 @@
 """Compare freshly computed results with the numbers published in the paper (``expected/paper_numbers.json``).
 
-    nett validate [--results DIR] [--cells nielsen-m narwhal-tusk_random ...]
+    nett validate [--results DIR] [--cells nielsen-m steel-wire_hightilt ...]
 
 Rule (cells with NeTT runs): the mean of the new NeTT runs must lie within 2 paper standard deviations of the paper
 mean (paper: mean +- SD of 4 runs). Deterministic baselines: relative difference <= 2 % (GPU L-BFGS is not bit-reproducible).

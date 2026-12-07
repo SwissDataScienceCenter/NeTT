@@ -1,6 +1,6 @@
 """``numbers.tex``: LaTeX macros so that the paper's text never hard-codes a number of a table.
 
-Macro names follow the manuscript (``\\gtOrientNettM``, ``\\rlNarwRandNett``, ``\\agrNettMR``, ``\\spCrossM`` ...);
+Macro names follow the manuscript (``\\gtOrientNettM``, ``\\rlBeavRandNett``, ``\\agrNettMR``, ``\\spCrossM`` ...);
 M, T, W = phantoms nielsen-m, nielsen-t, nielsen-mammoth.
 """
 from __future__ import annotations
@@ -18,8 +18,8 @@ CAP = {"orientation_error_mean": "Orient", "rsm_corr_mean": "Corr", "ra_mae": "R
 LETTER = {"nielsen-m": "M", "nielsen-t": "T", "nielsen-mammoth": "W"}
 NAME = {"SH": "mumott SH", "GK": "mumott GK", "ZH": "mumott ZH"}
 REALKEYS = {"steel-wire_random": "SteelRand", "steel-wire_hightilt": "SteelHigh", "aragonite_random": "AragRand", "aragonite_hightilt": "AragHigh",
-            "beaver-tooth_random": "BeavRand", "beaver-tooth_hightilt": "BeavHigh", "narwhal-tusk_random": "NarwRand",
-            "narwhal-tusk_hightilt": "NarwHigh", "bone_crossmount": "BoneCross"}
+            "beaver-tooth_random": "BeavRand", "beaver-tooth_hightilt": "BeavHigh",
+            "bone_crossmount": "BoneCross"}
 
 
 def macros(num: dict, R: Optional[Results] = None, agreement: Optional[dict] = None) -> str:

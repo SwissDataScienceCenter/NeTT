@@ -4,7 +4,27 @@ title: "NeTT: Neural Tensor Tomography"
 type: software
 license: MIT
 version: 0.1.0
+repository-code: "https://github.com/SwissDataScienceCenter/NeTT"
 authors:
-  - family-names: "TODO"
-    given-names: "TODO"
-# TODO before release: authors, DOI (Zenodo), paper reference
+  - family-names: "Barba"
+    given-names: "Luis"
+    affiliation: "Swiss Data Science Center (SDSC) at the Paul Scherrer Institute (PSI), Villigen, Switzerland"
+    email: "luis.barba-flores@psi.ch"
+  - family-names: "Béjar"
+    given-names: "Benjamin"
+    affiliation: "Swiss Data Science Center (SDSC) at the Paul Scherrer Institute (PSI), Villigen, Switzerland"
+  - family-names: "Liebi"
+    given-names: "Marianne"
+    affiliation: "Center for Photon Science, Paul Scherrer Institute (PSI), Villigen, Switzerland; Institute of Materials, École Polytechnique Fédérale de Lausanne (EPFL), Lausanne, Switzerland"
+preferred-citation:
+  type: article
+  title: "Neural Tensor Tomography: Implicit Neural Fields for X-Ray Scattering of Nanostructured Materials"
+  status: in-preparation
+  authors:
+    - family-names: "Barba"
+      given-names: "Luis"
+    - family-names: "Béjar"
+      given-names: "Benjamin"
+    - family-names: "Liebi"
+      given-names: "Marianne"
+# After publication: add journal, year and DOI to preferred-citation, and the DOI of the Zenodo code release.
